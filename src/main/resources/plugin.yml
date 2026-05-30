@@ -1,0 +1,22 @@
+name: NeltraCrateCore
+version: 1.0.0
+main: com.neltra.neltracratecore.NeltraCrateCore
+api-version: '1.21'
+description: Crate Core plugin with API and PlaceholderAPI support
+authors: [Neltra]
+folia-supported: true
+
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  neltracratecore:
+    description: NeltraCrateCore main command
+    usage: /neltracratecore give <api> <player> <amount>
+    aliases: [ncc]
+    permission: neltracratecore.admin
+
+permissions:
+  neltracratecore.admin:
+    description: Access NeltraCrateCore admin commands
+    default: op

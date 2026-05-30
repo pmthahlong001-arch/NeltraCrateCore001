@@ -1,0 +1,25 @@
+# NeltraCrateCore Configuration
+# Đăng ký các loại crate tại đây.
+# Tên (key) = tên API dùng trong lệnh và placeholder
+# Ví dụ: /neltracratecore give common Steve 5
+#         %neltracratecore_common% -> 5
+
+crates:
+  common:
+    display-name: "&aCommon Crate"
+    material: CHEST
+  rare:
+    display-name: "&bRare Crate"
+    material: ENDER_CHEST
+  legendary:
+    display-name: "&6Legendary Crate"
+    material: TRAPPED_CHEST
+
+messages:
+  give-success: "&a[NeltraCrateCore] &fĐã cho &e{player} &fx&e{amount} &fcrate &e{api}&f."
+  give-notify: "&a[NeltraCrateCore] &fBạn nhận được &ex{amount} &fcrate &e{api}&f!"
+  no-permission: "&c[NeltraCrateCore] Bạn không có quyền dùng lệnh này!"
+  player-not-found: "&c[NeltraCrateCore] Không tìm thấy player '{player}'."
+  crate-not-found: "&c[NeltraCrateCore] Crate API '{api}' không tồn tại."
+  invalid-amount: "&c[NeltraCrateCore] Số lượng phải là số nguyên dương."
+  usage: "&c[NeltraCrateCore] Dùng: /neltracratecore give <api> <player> <amount>"
